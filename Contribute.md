@@ -72,9 +72,10 @@ Name(s) of institution(s) involved in the project. If multiple, separate the val
 
 #### XML-TEI transcription
 The source text is encoded in XML-TEI. Possible values:
-0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML not used
-0.5     XML but not TEI
-1	XML-TEI is used
+
+* 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML not used
+* 0.5  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML but not TEI
+* 1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML-TEI is used
 
 #### XML-TEI transcription to download
 
