@@ -63,3 +63,22 @@ Name of project manager(s). If multiple, separate the values with a semicolon.
 Name(s) of institution(s) involved in the project. If multiple, separate the values with a semicolon.
 
 #### Audience
+
+#### Philological statement
+
+#### Account of textual variance
+
+#### Value of witnesses
+
+#### XML-TEI transcription
+
+#### XML-TEI transcription to download
+
+#### Images
+The values TRUE or FALSE are used to tell us if the edition comes with images. 
+
+#### Zoom images
+The values TRUE or FALSE are used to tell us if the user can zoom in or out of images within the edition.
+
+#### Image manipulation
+The values TRUE and FALSE are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
