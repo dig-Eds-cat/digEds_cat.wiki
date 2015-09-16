@@ -49,6 +49,7 @@ Here the values 1 or 0 should be used to say whether the edition is _prototype_ 
 The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used.
 
 #### Writing support
+The nature of the source text (manuscript, letter, notebook, etc.).
 
 #### Begin date
 Year the project started.
@@ -63,10 +64,17 @@ Name of project manager(s). If multiple, separate the values with a semicolon.
 Name(s) of institution(s) involved in the project. If multiple, separate the values with a semicolon.
 
 #### Audience
+The target audience of the edition project (scholars, general public, etc.).
 
 #### Philological statement
+*0: No information on the editorial methods and practices nor on the source (digital or printed) of the text.
+*0.5: No information on the source, but some information about the author, date and accuracy of the digital edition.
+*1: Complete information on the source of the text, as well as on the author, date and accuracy of the digital edition. Digital Humanities standards implemented, including modelling, markup language, data structure and software. Values may include a large range of standards used, including HTML, XML-TEI etc.
 
 #### Account of textual variance
+* 0: No account of textual variance is given. The digital edition is a reproduction of a given print edition without any account of variants.
+* 0.5: The digital edition is a reproduction of a given print scholarly edition and reproduces the selected textual variants extant in the apparatus criticus of that edition, or: the edition does not follow a digital paradigm, in that the variants are not automatically computable the way they are encoded
+* 1: This edition is “based on full-text transcription of original texts into electronic form” (vd. Proposition 2 in [this article](http://www.tei-c.org/About/Archive_new/ETE/Preview/robinson.xml) by P. Robinson).
 
 #### Value of witnesses
 
