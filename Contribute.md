@@ -94,7 +94,6 @@ The XML-TEI encoded text is available for download.
 * 0.5: partially
 * 1: yes
 
-
 #### Images
 The values 1 or 0 are used to tell us if the edition comes with images. 
 
@@ -105,16 +104,22 @@ The values 1 or 0 are used to tell us if the user can zoom in or out of images w
 The values 1 and 0 are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
 
 #### Source text translation
+The project provides a translation (not necessarily in English!) of the source text. If so, the corresponding [three-letter ISO code](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, type 0.
 
 #### Website language
+The language the project website is written in. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used.
 
 #### Glossary
+The values 1 or 0 are used to tell us if the edition provides a glossary.
 
 #### Indices
+The values 1 or 0 are used to tell us if the edition provides indices.
 
 #### String matching search
+The values 1 or 0 are used to tell us if the edition provides string matching search possibilities.
 
 #### Advanced search
+The values 1 or 0 are used to tell us if the edition provides an advanced search functionality.
 
 #### Creative Commons License
 
