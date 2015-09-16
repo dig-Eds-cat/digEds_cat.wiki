@@ -30,19 +30,19 @@ The name of the edition (project).
 The URL of the edition (project).
 
 #### Scholarly
-Here the values TRUE or FALSE should be used to say whether the edition is _scholarly_ in accordance with Patrick Sahle's definition of the term:
+Here the values 1 or 0 should be used to say whether the edition is _scholarly_ in accordance with Patrick Sahle's definition of the term:
 >An edition must be critical, must have critical components - a pure facsimile is not an edition, a digital library is not an edition.
 
 #### Digital
-Here the values TRUE or FALSE should be used to say whether the edition is _digital_ in accordance with Patrick Sahle's definition of the term:
+Here the values 1 or 0 should be used to say whether the edition is _digital_ in accordance with Patrick Sahle's definition of the term:
 >A digital edition can not be converted to a printed edition without substantial loss of content or functionality - vice versa: a retrodigitized printed edition is not a Scholarly Digital Edition (but it may evolve into a Scholarly Digital Edition through new content or functionalities).
 
 #### Edition
-Here the values TRUE or FALSE should be used to say whether the edition is _edition_ in accordance with Patrick Sahle's definition of the term:
+Here the values 1 or 0 should be used to say whether the edition is _edition_ in accordance with Patrick Sahle's definition of the term:
 >An edition must represent its material (usually as transcribed/edited text) - a catalog, an index, a descriptive database is not an edition.
 
 #### Prototype
-Here the values TRUE or FALSE should be used to say whether the edition is _prototype_ in accordance with Patrick Sahle's definition of the term:
+Here the values 1 or 0 should be used to say whether the edition is _prototype_ in accordance with Patrick Sahle's definition of the term:
 >A Scholarly Digital Edition (SDE) is a publication of the material in question; a SDE project is not the same as a SDE, that means a SDE is more than a plan or a prototype.
 
 #### Language
@@ -84,13 +84,13 @@ The XML-TEI encoded text is available for download.
 
 
 #### Images
-The values TRUE or FALSE are used to tell us if the edition comes with images. 
+The values 1 or 0 are used to tell us if the edition comes with images. 
 
 #### Zoom images
-The values TRUE or FALSE are used to tell us if the user can zoom in or out of images within the edition.
+The values 1 or 0 are used to tell us if the user can zoom in or out of images within the edition.
 
 #### Image manipulation
-The values TRUE and FALSE are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
+The values 1 and 0 are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
 
 #### Source text translation
 
@@ -139,5 +139,7 @@ The values TRUE and FALSE are used to tell us whether the user can manipulate th
 #### Infrastructure
 
 #### CDROM: Easy to access?
+If the edition is published on a CDROM, is this CDROM easy to access. If the edition is not on CDROM, type N/A.
 
 #### CDROM: cost
+How much does the CDROM cost. If the edition is not on CDROM, type N/A.
