@@ -20,10 +20,10 @@ This field broadly categorises an edition by the following periods:
 * Modern                  [1914 - 1965]
 * Contemporary            [1965 - Today]
 
-#### Time/Century
+**Time/Century**
 The specific year or century of the edition's source text.
 
-#### Edition_ID
+**Edition_ID**
 The name of the edition (project).
 
 #### URL
