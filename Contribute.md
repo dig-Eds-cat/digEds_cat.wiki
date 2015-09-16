@@ -38,8 +38,12 @@ Here the values TRUE or FALSE should be used to say whether the edition is _digi
 >A digital edition can not be converted to a printed edition without substantial loss of content or functionality - vice versa: a retrodigitized printed edition is not a Scholarly Digital Edition (but it may evolve into a Scholarly Digital Edition through new content or functionalities).
 
 #### Edition
+Here the values TRUE or FALSE should be used to say whether the edition is _edition_ in accordance with Patrick Sahle's definition of the term:
+>An edition must represent its material (usually as transcribed/edited text) - a catalog, an index, a descriptive database is not an edition.
 
 #### Prototype
+Here the values TRUE or FALSE should be used to say whether the edition is _prototype_ in accordance with Patrick Sahle's definition of the term:
+>A Scholarly Digital Edition (SDE) is a publication of the material in question; a SDE project is not the same as a SDE, that means a SDE is more than a plan or a prototype.
 
 #### Language
 The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used.
