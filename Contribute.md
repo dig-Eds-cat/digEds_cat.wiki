@@ -1,5 +1,5 @@
 ## How to contribute to this open repository
-This repository contains data previously collected with Google Spreadsheets and now hosted here in GitHub (thank you Kyle for the suggestion!). The reason for the migration was to allow for controlled contributions and better performance. 
+This repository contains data previously collected with Google Spreadsheets and now hosted here in GitHub (thank you [Kyle](https://github.com/kylepjohnson) for the suggestion!). The reason for the migration was to allow for controlled contributions and better performance. 
 The data is all collected in a single Comma Separated Value (.csv) file. There are two ways for you to contribute an edition or suggest changes: 
 
 1. If you're familiar with GitHub, you know what to do. Fork this repository, make said changes and send me a pull request.
