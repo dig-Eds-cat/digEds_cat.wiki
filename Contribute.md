@@ -10,7 +10,7 @@ GitHub doesn't currently display changes for .csv files. This means that, unlike
 ## Catalogue fields
 The fields the Catalogue uses to classify information are listed below. Most of them take free text but some should only use predefined values.
 
-**Historical Period**:
+#### Historical Period
 This field broadly categorises an edition by the following periods:
 
 * Antiquity               [700 BC - 500 AD]
@@ -20,21 +20,22 @@ This field broadly categorises an edition by the following periods:
 * Modern                  [1914 - 1965]
 * Contemporary            [1965 - Today]
 
-**Time/Century**:
+#### Time/Century
 The specific year or century of the edition's source text.
 
-**Edition_ID**:
+#### Edition_ID
 The name of the edition (project).
 
-**URL**:
+#### URL
 The URL of the edition (project).
 
-##### Scholarly
-Here the values TRUE or FALSE should be used to say whether the edition is _scholarly_ in accordance with Patrick Sahle's definition:
+#### Scholarly
+Here the values TRUE or FALSE should be used to say whether the edition is _scholarly_ in accordance with Patrick Sahle's definition of the term:
 >An edition must be critical, must have critical components - a pure facsimile is not an edition, a digital library is not an edition.
 
-
 #### Digital
+Here the values TRUE or FALSE should be used to say whether the edition is _digital_ in accordance with Patrick Sahle's definition of the term:
+>A digital edition can not be converted to a printed edition without substantial loss of content or functionality - vice versa: a retrodigitized printed edition is not a Scholarly Digital Edition (but it may evolve into a Scholarly Digital Edition through new content or functionalities).
 
 #### Edition
 
