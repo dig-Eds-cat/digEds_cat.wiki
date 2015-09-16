@@ -130,8 +130,6 @@ The values 1 or 0 are used to specify if the project is protected by a Creative 
 * 1: Open Access. The texts may be accessed through specific software, but the source is not accessible.
 * 1.5: Open Access and Open Source. All data underlying the digital edition is freely available for access, study, redistribution and improvement (reuse)
 
-#### If Open Access, how do I get the data? *DELETE FIELD*
-
 #### Linked Open Data (LOD)
 The values 1 or 0 are used to specify if the project makes use of LOD standards and if it is linked to other projects.
 
