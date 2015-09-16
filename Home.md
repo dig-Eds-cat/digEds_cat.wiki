@@ -26,3 +26,5 @@ The Catalogue is of great benefit as it provides:
 While currently serving as a doctoral survey, the Catalogue is being developed into a larger resource. With this website, I hope to encourage interested scholars to contribute to the project and, together, record extant electronic editions for the benefit of the Digital Humanities community.
 
 For more information on **how to contribute to the Catalogue**, visit the NAME page on this website.
+
+While open to contributions, I'm the only manager of the Catalogue.
