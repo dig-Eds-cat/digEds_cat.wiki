@@ -9,12 +9,20 @@ Below is a description of each field:
 * Long Nineteenth Century [1789 - 1914]
 * Modern [1914 - 1965]
 * Contemporary [1965 - Today]
+
 #### Time/Century
+
 #### Edition_ID
+
 #### URL
+
 #### Scholarly
+
 #### Digital
+
 #### Edition
+
 #### Prototype
+
 #### Language
 
