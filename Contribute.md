@@ -122,38 +122,49 @@ The values 1 or 0 are used to tell us if the edition provides string matching se
 The values 1 or 0 are used to tell us if the edition provides an advanced search functionality.
 
 #### Creative Commons License
+The values 1 or 0 are used to specify if the project is protected by a Creative Commons License. 
 
-#### Open source/Open access
+#### Open Source/Open Access
 
-#### If Open access, how do I get the data?
+#### If Open Access, how do I get the data?
 
 #### Linked Open Data (LOD)
 
-#### Crowdsourcing
+#### Crowd-sourcing
+The values 1 or 0 are used to specify if the project relies/relied on crowd-sourced contributions.
 
 #### Feedback
+The project provides a feedback space where users can add comments or suggestions.
 
 #### Technological statement
 
 #### Links to external resources
+The projects provides links to external relevant resources.
 
 #### OCR or keyed?
+The source text was digitised with Optical Character Recognition (OCR) software or manually keyed in.
 
 #### Mobile compatibility/app
+The project can be consulted on mobile devices.
 
 #### Print-friendly view
+The values 1 or 0 are used to tell if the project provides a print-friendly view of the text (e.g. PDF).
 
 #### Print facsimile (complementary output)
+The values 1 or 0 are used to specify if the digital project is complemented by a printed facsimile.
 
 #### Manuscript(s') repository
 
 #### Manuscript(s') place of origin (if known)
 
 #### Funding body
+The name of the funding agency.
 
 #### Budget (rough)
+How much the project cost.
 
 #### Infrastructure
+The technologies used to run the project (Drupal, Omeka, MySQL, etc.).
 
 #### CDROM: Easy to access?
 If the edition is published on a CDROM, is this CDROM easy to access. If the edition is not on CDROM, type N/A.
