@@ -1,7 +1,7 @@
 ## What is the _Catalogue of Digital Editions_?
 
 ## How to contribute to this open repository
-This repository contains data previously collected with Google Spreadsheets and now hosted here in GitHub. The reason for the migration was to allow for controlled contributions and better performance.
+This repository contains data previously collected with Google Spreadsheets and now hosted here in GitHub (thank you Kyle for the suggestion!). The reason for the migration was to allow for controlled contributions and better performance.
 
 ## Catalogue fields
 Below is a description of each field:
