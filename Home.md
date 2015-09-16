@@ -1,6 +1,6 @@
 Welcome to the digEds_cat wiki!
 
-### Historical Period
+#### Historical Period
 ## Time/Century
 ## Edition_ID
 ## URL
