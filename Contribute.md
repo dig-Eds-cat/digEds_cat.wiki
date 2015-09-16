@@ -82,3 +82,53 @@ The values TRUE or FALSE are used to tell us if the user can zoom in or out of i
 
 #### Image manipulation
 The values TRUE and FALSE are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
+
+#### Source text translation
+
+#### Website language
+
+#### Glossary
+
+#### Indices
+
+#### String matching search
+
+#### Advanced search
+
+#### Creative Commons License
+
+#### Open source/Open access
+
+#### If Open access, how do I get the data?
+
+#### Linked Open Data (LOD)
+
+#### Crowdsourcing
+
+#### Feedback
+
+#### Technological statement
+
+#### Links to external resources
+
+#### OCR or keyed?
+
+#### Mobile compatibility/app
+
+#### Print-friendly view
+
+#### Print facsimile (complementary output)
+
+#### Manuscript(s') repository
+
+#### Manuscript(s') place of origin (if known)
+
+#### Funding body
+
+#### Budget (rough)
+
+#### Infrastructure
+
+#### CDROM: Easy to access?
+
+#### CDROM: cost
