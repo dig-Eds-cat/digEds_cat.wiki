@@ -29,7 +29,7 @@ The name of the edition (project).
 **URL**:
 The URL of the edition (project).
 
-#### Scholarly
+##### Scholarly
 Here the values TRUE or FALSE should be used to say whether the edition is _scholarly_ in accordance with Patrick Sahle's definition:
 >An edition must be critical, must have critical components - a pure facsimile is not an edition, a digital library is not an edition.
 
