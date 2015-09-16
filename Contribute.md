@@ -2,7 +2,7 @@
 This repository contains data previously collected with [Google Spreadsheets](https://docs.google.com/spreadsheets/d/12QoVhEjOH5t6eyCLLaZYT9uOBKSYHu7ZuK6n7M62a4Y/edit#gid=531605858) and now hosted here in GitHub (thank you [Kyle](https://github.com/kylepjohnson) for the suggestion!). The reason for the migration was to allow for controlled contributions and better performance. 
 The data is all collected in a single Comma Separated Value (.csv) file. There are two ways for you to contribute an edition or suggest changes: 
 
-1. If you're familiar with GitHub, you know what to do. Fork this repository, make said changes and send me a pull request.
+1. If you're familiar with GitHub, you know what to do. Fork this repository, edit and send me a pull request.
 2. If you're not familiar with GitHub, you can either fill-in this FORM or create a GitHub [issue](https://github.com/gfranzini/digEds_cat/issues) with as much information about the edition as possible. The more information you provide, the sooner the edition will appear in the Catalogue.
 
 GitHub doesn't currently display changes for .csv files. This means that, unlike non-tabular data hosted in GitHub, you won't be able to see what's been changed when. A workaround solution _does exist_ but I haven't implemented it yet (in the hope GitHub will do it for me instead!). As it stands, the only way of documenting specific changes is to comment each commit with the information.
