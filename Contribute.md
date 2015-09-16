@@ -21,7 +21,7 @@ This field broadly categorises an edition by the following periods:
 * Contemporary            [1965 - Today]
 
 #### Time/Century
-The specific year or century of the edition's source text.
+The specific year or century of the edition's source text. If it is more than one text, the date range is used.
 
 #### Edition_ID
 The name of the edition (project).
