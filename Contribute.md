@@ -8,9 +8,11 @@ The data is all collected in a single Comma Separated Value (.csv) file. There a
 GitHub doesn't currently display changes for .csv files. This means that, unlike non-tabular data hosted in GitHub, you won't be able to see what's been changed when. A workaround solution _does exist_ but I haven't implemented it yet (in the hope GitHub will do it for me instead!). As it stands, the only way of documenting specific changes is to comment each commit with the information.
 
 ## Catalogue fields
-Below is a description of each field:
+The fields the Catalogue uses to classify information are listed below. Most of them take free text but some should only use predefined values.
 
 **Historical Period**
+This field broadly categorises an edition by the following periods:
+
 * Antiquity               [700 BC - 500 AD]
 * Middle Ages             [500 - 1500]
 * Early Modern            [1500 - 1789]
@@ -19,12 +21,16 @@ Below is a description of each field:
 * Contemporary            [1965 - Today]
 
 #### Time/Century
+The specific year or century of the edition's source text.
 
 #### Edition_ID
+The name of the edition (project).
 
 #### URL
+The URL of the edition (project).
 
 #### Scholarly
+Here the values TRUE or FALSE should be used to define whether the edition.
 
 #### Digital
 
@@ -33,3 +39,4 @@ Below is a description of each field:
 #### Prototype
 
 #### Language
+The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used.
