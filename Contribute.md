@@ -125,10 +125,15 @@ The values 1 or 0 are used to tell us if the edition provides an advanced search
 The values 1 or 0 are used to specify if the project is protected by a Creative Commons License. 
 
 #### Open Source/Open Access
+* 0: Proprietary, all material is copyrighted. The ‘source’ is closed and not reusable by other research projects. To access the material, users must pay a subscription.
+* 0.5: Same as above, but the subscription is free of charge.
+* 1: Open Access. The texts may be accessed through specific software, but the source is not accessible.
+* 1.5: Open Access and Open Source. All data underlying the digital edition is freely available for access, study, redistribution and improvement (reuse)
 
-#### If Open Access, how do I get the data?
+#### If Open Access, how do I get the data? *DELETE FIELD*
 
 #### Linked Open Data (LOD)
+The values 1 or 0 are used to specify if the project makes use of LOD standards and if it is linked to other projects.
 
 #### Crowd-sourcing
 The values 1 or 0 are used to specify if the project relies/relied on crowd-sourced contributions.
@@ -138,6 +143,7 @@ The project provides a feedback space where users can add comments or suggestion
 
 #### Technological statement
 This category assesses whether the project provides explicit and complete information about: 
+
 1. the Digital Humanities standards implemented; 
 2. the ‘openness’ policies listed above.
 
@@ -161,8 +167,10 @@ The values 1 or 0 are used to tell if the project provides a print-friendly view
 The values 1 or 0 are used to specify if the digital project is complemented by a printed facsimile.
 
 #### Manuscript(s') repository
+The institution in which the source text is kept today.
 
 #### Manuscript(s') place of origin (if known)
+If known, the location from which the source text originated or where it was produced.
 
 #### Funding body
 The name of the funding agency.
