@@ -11,20 +11,20 @@ Lists of digital editions already exist and have been around for many years:
 * [Dr. Cinzia Pusceddu](http://www.digitalvariants.org/e-philology)
 * [Dr. Patrick Sahle's Catalog of Digital Scholarly Editions](http://www.uni-koeln.de/~ahz26/vlet/vlet-about.html)
 * [Hunter College](http://goo.gl/cBjci)
-* Monastic Manuscript Project, http://earlymedievalmonasticism.org/listoflinks.html#Digital
-* Projects using the TEI, http://www.tei-c.org/Activities/Projects/index.xml
-* UCLA’s Catalogue of Digitized Medieval Manuscripts, http://manuscripts.cmrs.ucla.edu/index.php
+* [Monastic Manuscript Project](http://earlymedievalmonasticism.org/listoflinks.html#Digital)
+* [Projects using the TEI](http://www.tei-c.org/Activities/Projects/index.xml)
+* [UCLA’s Catalogue of Digitized Medieval Manuscripts](http://manuscripts.cmrs.ucla.edu/index.php)
 
 None, however, record project features, nor do they provide an easy means of browsing, viewing and downloading the data. This Catalogue was set-up to fill this gap as it not only provides an up-to-date record of what is currently available but breaks projects down into their constituent parts for a detailed understanding of their creation. 
 
 The Catalogue is of great benefit as it provides:
-* an accessible, unique record of what has been used and tested in the past, what works and what does not;
+* an accessible, unique record of what has been used and tested;
 * an insight into past, present and future projects;
 * the possibility of viewing trends or patterns (e.g. what time periods are most covered or which institutions produce the largest number of digital editions);
 * a means of identifying which areas need to be improved and flagging up broken links or errors.
 
-While currently serving as a doctoral survey, the Catalogue is being developed into a larger resource. With this website, I hope to encourage interested scholars to contribute to the project and, together, record extant electronic editions for the benefit of the Digital Humanities community.
+While initially serving as a doctoral survey, the Catalogue has now become a larger resource. With this website, I hope to encourage interested scholars to contribute to the project and, together, record extant electronic editions for the benefit of the Digital Humanities community.
 
-For more information on **how to contribute to the Catalogue**, visit the NAME page on this website.
+**If you want to contribute an edition**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do it!
 
 While open to contributions, I'm the only manager of the Catalogue.
