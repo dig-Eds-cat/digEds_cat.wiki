@@ -5,12 +5,12 @@ This research seeks to examine best practice in the field of digital editions by
 
 Lists of digital editions already exist and have been around for many years: 
 * [Associazione per l'Informatica Umanistica e la Cultura Digitale Wiki](http://linclass.classics.unibo.it/udwiki/index.php/Pagina_principale)
-* Digital Classicist, http://wiki.digitalclassicist.org/Digital_Critical_Editions_of_Texts_in_Greek_and_Latin
-* Dr. Aurélien Berra, http://philologia.hypotheses.org/corpus
-* Dr. Paolo Monella, http://goo.gl/smy6p (section 2.2)
-* Dr. Cinzia Pusceddu, http://www.digitalvariants.org/e-philology
-* Dr. Patrick Sahle's, Catalog of Digital Scholarly Editions, http://www.uni-koeln.de/~ahz26/vlet/vlet-about.html
-* Hunter College, http://goo.gl/cBjci
+* [Digital Classicist](http://wiki.digitalclassicist.org/Digital_Critical_Editions_of_Texts_in_Greek_and_Latin)
+* [Dr. Aurélien Berra](http://philologia.hypotheses.org/corpus)
+* [Dr. Paolo Monella](http://goo.gl/smy6p) (section 2.2)
+* [Dr. Cinzia Pusceddu](http://www.digitalvariants.org/e-philology)
+* [Dr. Patrick Sahle's Catalog of Digital Scholarly Editions](http://www.uni-koeln.de/~ahz26/vlet/vlet-about.html)
+* [Hunter College](http://goo.gl/cBjci)
 * Monastic Manuscript Project, http://earlymedievalmonasticism.org/listoflinks.html#Digital
 * Projects using the TEI, http://www.tei-c.org/Activities/Projects/index.xml
 * UCLA’s Catalogue of Digitized Medieval Manuscripts, http://manuscripts.cmrs.ucla.edu/index.php
