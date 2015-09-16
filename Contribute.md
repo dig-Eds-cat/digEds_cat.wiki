@@ -72,12 +72,16 @@ Name(s) of institution(s) involved in the project. If multiple, separate the val
 
 #### XML-TEI transcription
 The source text is encoded in XML-TEI. Possible values:
-
-* 0 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML not used
-* 0.5  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML but not TEI
-* 1 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; XML-TEI is used
+* 0: XML not used
+* 0.5: XML but not TEI
+* 1: XML-TEI is used
 
 #### XML-TEI transcription to download
+The XML-TEI encoded text is available for download.
+* 0: no
+* 0.5: partially
+* 1: yes
+
 
 #### Images
 The values TRUE or FALSE are used to tell us if the edition comes with images. 
