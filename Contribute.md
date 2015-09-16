@@ -47,3 +47,19 @@ Here the values TRUE or FALSE should be used to say whether the edition is _prot
 
 #### Language
 The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used.
+
+#### Writing support
+
+#### Begin date
+Year the project started.
+
+#### End date
+Year the project ended. If ongoing, leave blank or type 'present'.
+
+#### Manager
+Name of project manager(s). If multiple, separate the values with a semicolon.
+
+#### Institution(s)
+Name(s) of institution(s) involved in the project. If multiple, separate the values with a semicolon.
+
+#### Audience
