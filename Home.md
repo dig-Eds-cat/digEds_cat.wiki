@@ -1,6 +1,6 @@
 ## What is the _Catalogue of Digital Editions_?
 
-The present website showcases the research data collection work undertaken as part of my PhD work at the [UCLDH](http://www.ucl.ac.uk/dh) under the supervision of Dr Melissa Terras and Simon Mahony.
+The present website showcases the research data collection work undertaken as part of my PhD work at the [UCL Centre for Digital Humanities](http://www.ucl.ac.uk/dh) under the supervision of Dr Melissa Terras and Simon Mahony.
 This research seeks to examine best practice in the field of digital editions by collating relevant evidence in a detailed catalogue of extant electronic text projects. The catalogue records features, scope, philological as well as technological aspects.
 
 Lists of digital editions already exist and have been around for many years. 
