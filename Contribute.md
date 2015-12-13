@@ -103,6 +103,9 @@ The values 1 or 0 are used to tell us if the user can zoom in or out of images w
 #### Image manipulation
 The values 1 and 0 are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
 
+#### Text-image linking
+The transcription and the image are linked so that clicking on a word in the image brings up the corresponding textual token and viceversa.
+
 #### Source text translation
 The project provides a translation (not necessarily in English!) of the source text. If so, the corresponding [three-letter ISO code](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, type 0.
 
