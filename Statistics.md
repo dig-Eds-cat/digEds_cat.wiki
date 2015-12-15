@@ -2,7 +2,7 @@ On **14th December 2015** the _Catalogue_ reached **204 editions**.
 
 ![](https://github.com/gfranzini/digEds_cat/blob/master/2015-12-15-overview.png)
 
-You can download a copy of this dynamic chart from this repository's [homepage](https://github.com/gfranzini/digEds_cat) ('barStacked'). To interact with the chart in the browser, open the **digEdsCat.html** file in a text editor and:
+You can download a copy of this dynamic chart from this repository's [homepage](https://github.com/gfranzini/digEds_cat) ('barStacked' folder). To interact with the chart in the browser, open the folder's **digEdsCat.html** file in a text editor and:
 
 1. Edit the `src` value in this line of code:
 
