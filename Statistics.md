@@ -1,4 +1,4 @@
-* **In December 2015** the Catalogue reached 205 editions.
+**On 14th December 2015** the _Catalogue_ reached 205 editions.
 
 ![](https://github.com/gfranzini/digEds_cat/blob/master/2015-12-15-overview.png)
 
