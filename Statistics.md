@@ -8,7 +8,7 @@ You can download a copy of this dynamic chart from this repository's [homepage](
 
 `<script type="text/javascript" src="https://github.com/gfranzini/digEds_cat/blob/master/barStacked/amcharts/amcharts.js"></script>`
 
-so that it reflects the path you downloaded the chart folder to. If you've downloaded to the Desktop, for example, your path should look something like this: 
+so that it reflects the path you downloaded the chart folder to. If you've downloaded it to your Desktop, for example, your path should look something like this: 
 
 `<script type="text/javascript" src="file:///Users/johnsmith/Desktop/barStacked/amcharts/amcharts.js"></script>`
 
