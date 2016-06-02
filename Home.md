@@ -23,6 +23,5 @@ The Catalogue is of great benefit as it provides:
 * the possibility of viewing trends or patterns (e.g. what time periods are most covered or which institutions produce the largest number of digital editions);
 * a means of identifying which areas need to be improved and flagging up broken links or errors.
 
-While initially serving as a doctoral survey, the Catalogue has now become a larger resource. With this website, I hope to encourage interested scholars to contribute to the project and, together, record extant electronic editions for the benefit of the Digital Humanities community.
 
 **If you want to contribute an edition**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do it!
