@@ -25,4 +25,4 @@ The Catalogue is of great benefit as it provides:
 
 
 
-**If you want to contribute an edition**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do it!
+**If you would like to suggest an edition for inclusion**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do it!
