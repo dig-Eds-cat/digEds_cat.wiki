@@ -1,0 +1,3 @@
+As of 2016, the [Austrian Centre for Digital Humanities](https://acdh.oeaw.ac.at/acdh/) at the Austrian Academy of Sciences is developing a web application to interactively browse the Catalogue. Among other things, users will be able to visualise the data as charts and maps, and to perform advanced searches with the help of filters. The application won't take new additions to the Catalogue but will accommodate and regularly feed comments and bug reports to this repository for moderation.
+
+Some of the digital editions present in this Catalogue have been reviewed by the [RIDE Journal](http://ride.i-d-e.de/). Make sure to check it out.
