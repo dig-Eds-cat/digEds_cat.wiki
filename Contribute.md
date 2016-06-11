@@ -140,10 +140,7 @@ The values 1 or 0 are used to specify if the project relies/relied on crowd-sour
 The project provides a feedback space where users can add comments or suggestions.
 
 #### Technological statement
-This category assesses whether the project provides explicit and complete information about: 
-
-1. the Digital Humanities standards implemented; 
-2. the ‘openness’ policies listed above.
+This category assesses whether the project provides explicit and complete information about the Digital Humanities standards implemented and the ‘openness’ policies listed above.
 
 * 0: no explicit statement on standards and openness policies.
 * 0.5: partial information.
