@@ -134,6 +134,9 @@ The values 1 or 0 are used to specify if the project is protected by a Creative 
 #### Linked Open Data (LOD)
 The values 1 or 0 are used to specify if the project makes use of LOD standards and if it is linked to other projects.
 
+#### API
+The values 1 or 0 are used to specify if the project comes with an API (Application Programming Interface).
+
 #### Crowd-sourcing
 The values 1 or 0 are used to specify if the project relies/relied on crowd-sourced contributions.
 
