@@ -39,10 +39,6 @@ Here the values 1 or 0 should be used to say whether the edition is _digital_ in
 Here the values 1 or 0 should be used to say whether the edition is _edition_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
 >An edition must represent its material (usually as transcribed/edited text) - a catalog, an index, a descriptive database is not an edition.
 
-#### Prototype
-Here the values 1 or 0 should be used to say whether the edition is _prototype_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
->A Scholarly Digital Edition (SDE) is a publication of the material in question; a SDE project is not the same as a SDE, that means a SDE is more than a plan or a prototype.
-
 #### Language
 The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used.
 
