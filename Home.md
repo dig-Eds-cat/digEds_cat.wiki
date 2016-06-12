@@ -1,7 +1,7 @@
 ![Catalogue_logo](https://github.com/gfranzini/digEds_cat/blob/master/DigEds_Cat_small.png)
 ## What is the _Catalogue of Digital Editions_?
 This wiki showcases the research data collection work I did as part of my PhD studies at the [UCL Centre for Digital Humanities](http://www.ucl.ac.uk/dh) under the supervision of Prof. Melissa Terras and Simon Mahony.
-This research seeks to examine best practice in the field of digital editions by collating relevant evidence in a detailed catalogue of extant electronic text projects. The editions included in the Catalogue come from numerous sources and their selection follows basic criteria: the electronic texts can be ongoing or complete projects, born-digital editions or electronic reproductions of print volumes.
+This research seeks to examine best practice in the field of digital editions by collating relevant evidence in a detailed catalogue of extant electronic text projects. The editions included in the _Catalogue_ come from numerous sources and their selection follows basic criteria: the electronic texts can be ongoing or complete projects, born-digital editions or electronic reproductions of print volumes.
 
 Lists of digital editions already exist and have been around for many years: 
 * [Associazione per l'Informatica Umanistica e la Cultura Digitale Wiki](http://linclass.classics.unibo.it/udwiki/index.php/Pagina_principale)
@@ -15,14 +15,7 @@ Lists of digital editions already exist and have been around for many years:
 * [Projects using the TEI](http://www.tei-c.org/Activities/Projects/index.xml)
 * [UCLA’s Catalogue of Digitized Medieval Manuscripts](http://manuscripts.cmrs.ucla.edu/index.php)
 
-None, however, record project features, nor do they provide an easy means of browsing, viewing and downloading the data. This Catalogue was set-up to fill this gap as it not only provides an up-to-date record of what is currently available but breaks projects down into their constituent parts for a detailed understanding of their creation. 
+None, however, record project features, nor do they provide an easy means of browsing, viewing and downloading the data. This _Catalogue_ was set-up to fill this gap: not only does it break projects down into their constituent parts for a detailed understanding of their creation but its simple structure (.csv file) can be downloaded and converted to other formats for reuse. The Creative Commons License attached to this data allows you to reuse the _Catalogue_ in your work as long as you credit the source and share your research in the same fashion.
+I'll maintain the _Catalogue_ for as long as my means allow and regardless of any derivative work or project.
 
-The Catalogue is of great benefit as it provides:
-* an accessible, unique record of what has been used and tested;
-* an insight into past, present and future projects;
-* the possibility of viewing trends or patterns (e.g. what time periods are most covered or which institutions produce the largest number of digital editions);
-* a means of identifying which areas need to be improved and flagging up broken links or errors.
-
-
-
-**If you would like to suggest an edition for inclusion**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do it!
+**If you would like to suggest an edition for inclusion**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do so!
