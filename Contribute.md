@@ -49,7 +49,7 @@ The nature of the source text (manuscript, letter, notebook, etc.).
 Year the project started.
 
 #### End date
-Year the project ended. If ongoing, leave blank or type 'present'.
+Year the project ended. If ongoing type 'present'.
 
 #### Manager
 Name of project manager(s). If multiple, separate the values with a semicolon.
@@ -98,7 +98,7 @@ The values 1 or 0 are used to tell us if the user can zoom in or out of images w
 The values 1 and 0 are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
 
 #### Text-image linking
-The transcription and the image are linked so that clicking on a word in the image brings up the corresponding textual token and viceversa.
+The transcription and the image are linked so that clicking on a word in the image brings up the corresponding textual token and vice-versa.
 
 #### Source text translation
 The project provides a translation (not necessarily in English!) of the source text. If so, the corresponding [three-letter ISO code](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, type 0.
@@ -137,7 +137,7 @@ The values 1 or 0 are used to specify if the project comes with an API (Applicat
 The values 1 or 0 are used to specify if the project relies/relied on crowd-sourced contributions.
 
 #### Feedback
-The project provides a feedback space where users can add comments or suggestions.
+The values 1 or 0 are used to specify if the project provides a feedback space or contact information for users to make comments or suggestions.
 
 #### Technological statement
 This category assesses whether the project provides explicit and complete information about the Digital Humanities standards implemented and the ‘openness’ policies listed above.
@@ -147,13 +147,13 @@ This category assesses whether the project provides explicit and complete inform
 * 1: complete information.
 
 #### Links to external resources
-The projects provides links to external relevant resources.
+The values 1 or 0 are used to tell if the project provides links to external relevant resources.
 
 #### OCR or keyed?
 The source text was digitised with Optical Character Recognition (OCR) software or manually keyed in.
 
 #### Mobile compatibility/app
-The project can be consulted on mobile devices.
+The values 1 or 0 are used to tell if the project can be seamlessly consulted on mobile devices.
 
 #### Print-friendly view
 The values 1 or 0 are used to tell if the project provides a print-friendly view of the text (e.g. PDF).
@@ -170,7 +170,7 @@ If known, the location from which the source text originated or where it was pro
 #### Funding body
 The name of the funding agency.
 
-#### Budget (rough)
+#### Budget
 How much the project cost.
 
 #### Infrastructure
