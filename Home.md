@@ -16,6 +16,6 @@ Lists of digital editions already exist and have been around for many years:
 * [UCLA’s Catalogue of Digitized Medieval Manuscripts](http://manuscripts.cmrs.ucla.edu/index.php)
 
 None, however, record project features, nor do they provide an easy means of browsing, viewing and downloading the data. This _Catalogue_ was set-up to fill this gap: not only does it break projects down into their constituent parts for a detailed understanding of their creation but its simple structure (.csv file) can be downloaded and converted to other formats for reuse. The Creative Commons License attached to this data allows you to reuse the _Catalogue_ in your work as long as you credit the source and share your research in the same fashion.
-I'll maintain the _Catalogue_ for as long as my means allow and regardless of any derivative work or project.
+I'll maintain the _Catalogue_ for as long as my means will allow and regardless of any derivative work or project.
 
 **If you would like to suggest an edition for inclusion**, please visit the [Contribute](https://github.com/gfranzini/digEds_cat/wiki/Contribute) page in this wiki to learn how to do so!
