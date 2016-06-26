@@ -113,7 +113,7 @@ The values 1 or 0 are used to tell us if the edition provides a glossary.
 The values 1 or 0 are used to tell us if the edition provides indices.
 
 #### String matching search
-The values 1 or 0 are used to tell us if the edition provides string matching search possibilities.
+The values 1 or 0 are used to tell us if the edition provides string matching (full text) search possibilities.
 
 #### Advanced search
 The values 1 or 0 are used to tell us if the edition provides an advanced search functionality.
