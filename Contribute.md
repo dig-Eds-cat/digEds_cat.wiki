@@ -125,7 +125,8 @@ The values 1 or 0 are used to specify if the project is protected by a Creative 
 * 0: Proprietary, all material is copyrighted. The ‘source’ is closed and not reusable by other research projects. To access the material, users must pay a subscription.
 * 0.5: Same as above, but the subscription is free of charge.
 * 1: Open Access. The texts may be accessed through specific software, but the source is not accessible.
-* 1.5: Open Access and Open Source. All data underlying the digital edition is freely available for access, study, redistribution and improvement (reuse)
+* 1.5: Open Access and Open Source. Part of the data underlying the digital edition (e.g. text but not images) is freely available for access, study, redistribution and improvement (reuse).
+* 2: Open Access and Open Source. All data underlying the digital edition is freely available for access, study, redistribution and improvement (reuse).
 
 #### Linked Open Data (LOD)
 The values 1 or 0 are used to specify if the project makes use of LOD standards and if it is linked to other projects.
