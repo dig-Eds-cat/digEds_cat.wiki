@@ -40,25 +40,25 @@ Here the values 1 or 0 should be used to say whether the edition is _edition_ in
 >An edition must represent its material (usually as transcribed/edited text) - a catalog, an index, a descriptive database is not an edition.
 
 #### Language
-The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used.
+The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used. 
 
 #### Writing support
 The nature of the source text (manuscript, letter, notebook, etc.).
 
 #### Begin date
-Year the project started.
+Year the project started. If not specified, use 0.
 
 #### End date
-Year the project ended. If ongoing type 'present'.
+Year the project ended. If ongoing type 'present'. If not specified, use 0.
 
 #### Manager
-Name of project manager(s). If multiple, separate the values with a semicolon.
+Name of project manager(s). If multiple, separate the values with a semicolon. If not specified, use 0.
 
 #### Institution(s)
-Name(s) of institution(s) involved in the project. If multiple, separate the values with a semicolon.
+Name(s) of institution(s) involved in the project. If multiple, separate the values with a semicolon. If not specified, use 0.
 
 #### Audience
-The target audience of the edition project (scholars, general public, etc.).
+The target audience of the edition project (scholars, general public, etc.). If not specified, use 0.
 
 #### Philological statement
 * 0: No information on the editorial methods and practices nor on the source (digital or printed) of the text.
@@ -98,7 +98,7 @@ The values 1 or 0 are used to tell us if the user can zoom in or out of images w
 The values 1 and 0 are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
 
 #### Text-image linking
-The transcription and the image are linked so that clicking on a word in the image brings up the corresponding textual token and vice-versa.
+The values 1 and 0 are used to tell us whether the transcription and the image are linked so that clicking on a word in the image brings up the corresponding textual token and vice-versa.
 
 #### Source text translation
 The project provides a translation (not necessarily in English!) of the source text. If so, the corresponding [three-letter ISO code](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, type 0.
