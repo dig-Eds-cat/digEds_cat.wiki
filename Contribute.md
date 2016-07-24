@@ -154,7 +154,7 @@ The values 1 or 0 are used to tell if the project provides links to external rel
 The source text was digitised with Optical Character Recognition (OCR) software or manually keyed in.
 
 #### Mobile compatibility/app
-The values 1 or 0 are used to tell if the project can be seamlessly consulted on mobile devices.
+The values 1, 0 and 0.5 are used to tell if the project can be seamlessly consulted on mobile devices. 0.5 means that some functionality is mobile-friendly but not all.
 
 #### Print-friendly view
 The values 1 or 0 are used to tell if the project provides a print-friendly view of the text (e.g. PDF).
