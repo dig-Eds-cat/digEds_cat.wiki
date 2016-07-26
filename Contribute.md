@@ -6,7 +6,9 @@ The data is all collected in a single Comma Separated Value (.csv) file. There a
 2. If you're not familiar with GitHub, you can create a GitHub [issue](https://github.com/gfranzini/digEds_cat/issues) with as much information about the edition as possible. The more information you provide, the sooner the edition will appear in the Catalogue.
 
 ## Catalogue fields
-The fields the Catalogue uses to classify information are listed below. Most of them take free text but some should only use predefined values. If you think the Catalogue should contain more fields, please add an [issue](https://github.com/gfranzini/digEds_cat/issues) with details and I'll get back to you!
+The fields the _Catalogue_ uses to classify information are listed below. Most of them take free text but some should only use predefined values. If you think the _Catalogue_ should contain more fields, please add an [issue](https://github.com/gfranzini/digEds_cat/issues) with details and I'll get back to you!
+
+**NB:** **Blank** cells in the _Catalogue_ need to be filled in. The reason they are blank is because I haven't added the relevant information yet. The words "**not provided**" are used to indicate that the website or project does not provide the necessary information.
 
 #### Historical Period
 This field broadly categorises an edition by the following periods:
