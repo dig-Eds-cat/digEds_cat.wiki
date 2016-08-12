@@ -163,7 +163,7 @@ The source text was digitised with Optical Character Recognition (OCR) software 
 The values 1, 0 and 0.5 are used to tell if the project can be seamlessly consulted on mobile devices. 0.5 means that some functionality is mobile-friendly but not all.
 
 #### Print-friendly view
-The values 1 or 0 are used to tell if the project provides a print-friendly view of the text (e.g. PDF).
+The values 1 or 0 are used to tell if the project provides a print-friendly view of the text (e.g. PDF) or if the browser produces a suitable, printable version of the content.
 
 #### Print facsimile (complementary output)
 The values 1 or 0 are used to specify if the digital project is complemented by a printed facsimile.
