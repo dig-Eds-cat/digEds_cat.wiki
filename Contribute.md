@@ -175,7 +175,7 @@ The institution in which the source text is kept today.
 If known, the location from which the source text originated or where it was produced.
 
 #### Funding body
-The name of the funding agency.
+The name of the funding agency. N/A is used if the project isn't supported by third-party funding.
 
 #### Budget
 How much the project cost.
