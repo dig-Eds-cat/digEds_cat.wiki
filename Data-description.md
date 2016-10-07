@@ -1,4 +1,6 @@
 The _Catalogue_ is continuously growing, and information related to previously processed entries is also updated or corrected retrospectively.
+BLANK
+NOT PROVIDED
 
 ## How to contribute to this open repository
 This repository contains data previously collected with [Google Spreadsheets](https://docs.google.com/spreadsheets/d/12QoVhEjOH5t6eyCLLaZYT9uOBKSYHu7ZuK6n7M62a4Y/edit#gid=531605858) and now hosted here in GitHub (thank you [Kyle](https://github.com/kylepjohnson) for the suggestion!). The reason for the migration was to allow for controlled contributions and better performance. 
