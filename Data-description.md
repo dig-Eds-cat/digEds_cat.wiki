@@ -184,9 +184,3 @@ How much the project cost.
 
 #### Infrastructure
 The technologies used to run the project (Drupal, Omeka, MySQL, etc.).
-
-#### CDROM: Easy to access?
-If the edition is published on a CDROM, is this CDROM easy to access. If the edition is not on CDROM, type N/A.
-
-#### CDROM: cost
-How much does the CDROM cost. If the edition is not on CDROM, type N/A.
