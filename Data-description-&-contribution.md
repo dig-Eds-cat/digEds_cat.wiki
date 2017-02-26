@@ -9,10 +9,12 @@ The data is all collected in a single Comma Separated Value (.csv) file. There a
 1. If you're familiar with GitHub, you know what to do. Fork this repository, edit and send me a pull request. 
 2. If you're not familiar with GitHub, you can create a GitHub [issue](https://github.com/gfranzini/digEds_cat/issues) with as much information about the edition as possible. The more information you provide, the sooner the edition will appear in the Catalogue.
 
+It is important you are consistent and follow these guidelines for the [web application](https://dig-ed-cat.eos.arz.oeaw.ac.at/) to display your contribution correctly.
+
 ## Catalogue fields
 The fields the _Catalogue_ uses to classify information are listed below. Most of them take free text but some should only use predefined values. If you think the _Catalogue_ should contain more fields, please add an [issue](https://github.com/gfranzini/digEds_cat/issues) with details and I'll get back to you!
 
-**NOTE:** **BLANK** cells in the _Catalogue_ need to be filled in. The reason they are blank is because I haven't added the relevant information yet. The words "**NOT PROVIDED**" are used to indicate that the website or project does not provide the necessary information.
+**NOTE:** Blank cells in the _Catalogue_ need to be filled in. The words "**not provided**" are used to indicate that the website or project does not provide the information.
 
 &nbsp;
 
@@ -51,7 +53,7 @@ Here the values 1 or 0 should be used to say whether the edition is _edition_ in
 The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used. 
 
 #### Writing support
-The nature of the source text (manuscript, letter, notebook, etc.).
+The nature of the source text (manuscript, letter, notebook, etc.). Use the singular form of the tag only (e.g. "Letter" even if the edition contains multiple) and capitalise the first letter.
 
 #### Begin date
 Year the project started. If not specified, use 0.
