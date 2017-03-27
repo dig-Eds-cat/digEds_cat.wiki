@@ -6,8 +6,8 @@ The .csv file contains a header row with numerous fields, each addressing a part
 
 This repository contains two .csv files:
 
-1. digEds_cat.csv: this is the complete _Catalogue_ and the file you'll want to download, reuse or contribute to.
-2. institutions_places_enriched.csv: this file collects the coordinates of geographical locations for their display in the web application.
+1. `digEds_cat.csv`: this is the complete _Catalogue_ and the file you'll want to download, reuse or contribute to.
+2. `institutions_places_enriched.csv`: this file collects the coordinates of geographical locations mentioned in the _Catalogue_ for their display in the web application.
 
 ## How to contribute a digital edition to the _Catalogue_
 There are **three different ways to contribute a digital edition**: 
