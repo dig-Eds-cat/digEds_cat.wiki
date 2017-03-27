@@ -1,25 +1,30 @@
-The _Catalogue_ is continuously growing, and information related to previously processed entries is also updated or corrected retrospectively. This page describes the data categories and values. 
+## How the data is collected and organised in the _Catalogue_
+The _Catalogue of Digital Editions_ is continuously updated with new digital editions and the latest information pertaining to the previously processed entries.
+All of the data is collected in a single **c**omma **s**eparated **v**alue (.csv) file. Updates to the .csv file are regularly synced with the _Catalogue of Digital Editions Web App_. 
 
-**Empty cells** need filling-in. Cells containing the words _**not-provided**_ indicate that the project doesn't make this information available via its website (or not clearly, at least).
+The .csv file contains a header row with numerous fields, each addressing a particular aspect or feature of digital editions. Each digital edition occupies a row in the .csv file and should provide information for all the fields listed in the header row. **No cell should be left empty**. Having said that, the _Catalogue_ today _does_ contain many empty cells - this is the result of previous developments but efforts are being made to correct the issue. 
 
-## How to contribute to this open repository
-This repository contains data previously collected with [Google Spreadsheets](https://docs.google.com/spreadsheets/d/12QoVhEjOH5t6eyCLLaZYT9uOBKSYHu7ZuK6n7M62a4Y/edit#gid=531605858) and now hosted here in GitHub (thank you [Kyle](https://github.com/kylepjohnson) for the suggestion!). The reason for the migration was to allow for controlled contributions and better performance. 
-The data is all collected in a single Comma Separated Value (.csv) file. There are two ways for you to contribute an edition or suggest changes: 
+## How to contribute a digital edition to the _Catalogue_
+There are **three different ways to contribute a digital edition**: 
 
-1. If you're familiar with GitHub, you know what to do. Fork this repository, edit and send me a pull request. 
-2. If you're not familiar with GitHub, you can create a GitHub [issue](https://github.com/gfranzini/digEds_cat/issues) with as much information about the edition as possible. The more information you provide, the sooner the edition will appear in the Catalogue.
+1. If you're familiar with GitHub, you know what to do: fork this repository, edit the .csv file and send a pull request. 
+2. If you're not familiar with GitHub, you can create a GitHub [issue](https://github.com/gfranzini/digEds_cat/issues) with as much information about the edition as possible (see "Data fields" section below). The more information you provide, the sooner the edition will appear in the _Catalogue_.
+3. If you'd rather not use GitHub at all, you can fill-in a Google Form at this address: https://goo.gl/forms/4Ya3jwRCBi0VSexx2 Your entry will be moderated and added to the _Catalogue_ by an administrator.
 
-It is important you are consistent and follow these guidelines for the [web application](https://dig-ed-cat.eos.arz.oeaw.ac.at/) to display your contribution correctly.
+It's important you're consistent and follow these guidelines for the [web application](https://dig-ed-cat.eos.arz.oeaw.ac.at/) to display your contribution correctly.
 
-## Catalogue fields
-The fields the _Catalogue_ uses to classify information are listed below. Most of them take free text but some should only use predefined values. If you think the _Catalogue_ should contain more fields, please add an [issue](https://github.com/gfranzini/digEds_cat/issues) with details and I'll get back to you!
+If you want to **suggest changes to existing editions**, please add these as issues in this repository with the name of the edition in question.
 
-**NOTE:** Blank cells in the _Catalogue_ need to be filled in. The words "**not provided**" are used to indicate that the website or project does not provide the information.
+## Data fields in the _Catalogue_
+The fields the _Catalogue_ uses to classify information are listed below. Some take free text, others use predefined values. 
+The words "**not provided**" are used to indicate that the website or project does not provide the relevant information.
+However you choose to contribute a digital edition to the _Catalogue_, please ensure you address as many of the following fields as possible.
 
+You can print a PDF-version of these fields here.
 &nbsp;
 
 #### Historical Period
-This field broadly categorises an edition by the following periods:
+This field broadly categorises the source material of a digital edition by the following periods:
 
 * Antiquity               [700 BC - 500 AD]
 * Middle Ages             [500 - 1500]
@@ -29,51 +34,51 @@ This field broadly categorises an edition by the following periods:
 * Contemporary            [1965 - Today]
 
 #### Time/Century
-The specific year or century of the edition's source text. If it is more than one text, the date range is used.
+The specific year(s) or century of the digital edition's source material. Year ranges can also be added in the format YYYY-YYYY.
 
-#### Edition_ID
-The name of the edition (project).
+#### Edition ID
+The name of the digital edition project.
 
 #### URL
-The URL of the edition (project).
+The URL of the digital edition project.
 
 #### Scholarly
-Here the values 1 or 0 should be used to say whether the edition is _scholarly_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
+Here the values 0 [no] or 1 [yes] should be used to say whether the edition is _scholarly_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
 >An edition must be critical, must have critical components - a pure facsimile is not an edition, a digital library is not an edition.
 
-#### Digital
-Here the values 1 or 0 should be used to say whether the edition is _digital_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
->A digital edition can not be converted to a printed edition without substantial loss of content or functionality - vice versa: a retrodigitized printed edition is not a Scholarly Digital Edition (but it may evolve into a Scholarly Digital Edition through new content or functionalities).
+#### Digital vs. Digitised
+Here the values 0 [no] or 1 [yes] should be used to say whether the digital edition is _digital_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
+>"A digitized print edition is not a "digital edition". If the paradigm of an edition is limited to the two-dimensional space of the "page" and to typographic means of information representation, then it's not a digital edition." (see: http://www.digitale-edition.de/vlet-about.html)
 
 #### Edition
-Here the values 1 or 0 should be used to say whether the edition is _edition_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
+Here the values values 0 [no] or 1 [yes] should be used to say whether the digital edition is an _edition_ in accordance with [Patrick Sahle](http://www.digitale-edition.de/vlet-about.html)'s definition of the term:
 >An edition must represent its material (usually as transcribed/edited text) - a catalog, an index, a descriptive database is not an edition.
 
 #### Language
-The language(s) of the source text. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used. 
+The language(s) the source material is written in [three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) are used. 
 
 #### Writing support
-The nature of the source text (manuscript, letter, notebook, etc.). Use the singular form of the tag only (e.g. "Letter" even if the edition contains multiple) and capitalise the first letter.
+The nature of the source material (manuscript, letter, notebook, etc.). Use the singular form of the tag only (e.g. "Letter" even if the edition contains multiple) and capitalise the first letter.
 
 #### Begin date
-Year the project started. If not specified, use 0.
+Year the project started. If not specified, use "not provided".
 
 #### End date
-Year the project ended. If ongoing type 'present'. If not specified, use 0.
+Year the project ended. If ongoing type 'present'. If not specified, use "not provided".
 
 #### Manager
-Name of project manager(s). If multiple, separate the values with a semicolon. If not specified, use 0.
+Name and surname of principal investigator/manager/coordinator.
 
-#### Institution(s)
-Name(s) of institution(s) involved in the project. If multiple, separate the values with a semicolon. If not specified, use 0.
+#### Participating institution(s)
+Institution(s) involved in the project. If multiple, separate with a semicolon. If not specified, use "not provided".
 
 #### Audience
-The target audience of the edition project (scholars, general public, etc.). If not specified, use 0.
+The target audience of the digital edition project (scholars, students, general public, etc.). If not specified, use "not provided".
 
 #### Philological statement
 * 0: No information on the editorial methods and practices nor on the source (digital or printed) of the text.
 * 0.5: No information on the source, but some information about the author, date and accuracy of the digital edition.
-* 1: Complete information on the source of the text, as well as on the author, date and accuracy of the digital edition. Digital Humanities standards implemented, including modelling, markup language, data structure and software. Values may include a large range of standards used, including HTML, XML-TEI etc.
+* 1: Complete information on the source of the text, as well as on the author, date and accuracy of the digital edition. Digital Humanities standards implemented, including modelling, markup language, data structure and software.
 
 #### Account of textual variance
 * 0: No account of textual variance is given. The digital edition is a reproduction of a given print edition without any account of variants.
@@ -81,108 +86,110 @@ The target audience of the edition project (scholars, general public, etc.). If 
 * 1: This edition is “based on full-text transcription of original texts into electronic form” (vd. Proposition 2 in [this article](http://www.tei-c.org/About/Archive_new/ETE/Preview/robinson.xml) by P. Robinson).
 
 #### Value of witnesses
-* N/A: Not applicable, as no information about the source of the text is given, though it is easily assumable that the source is another digital edition or a printed edition (possibly even a scholarly edition).
-* 0: The only witness modelled digitally is a printed non-scholarly edition, used as a source for the digital edition.
+* N/A: Not applicable, as no information about the source of the text is given, though it is easily assumable that the source is another digital or printed edition (possibly even a scholarly edition).
+* 0: The only witness modelled digitally is a printed non-scholarly edition used as a source for the digital edition.
 * 0.5: Same as above, but the witness/source is a scholarly edition.
 * 1: The witnesses are traditional philological primary sources (including manuscripts, inscriptions or papyri).
 
 #### XML-TEI transcription
-The source text is encoded in XML-TEI. Possible values:
+The source material is encoded in XML-TEI. Values:
 * 0: XML not used
 * 0.5: XML but not TEI
 * 1: XML-TEI is used
 
-#### XML-TEI transcription to download
-The XML-TEI encoded text is available for download.
+#### XML(TEI) transcription is available to download
+The XML(TEI) encoded text is available for download.
 * 0: no
 * 0.5: partially
 * 1: yes
 
 #### Images
-The values 1 or 0 are used to tell us if the edition comes with images. 
+The values 0 [no], 0.5 [some] or 1 [yes] are used to specify if the edition comes with images. 
 
 #### Zoom images
-The values 1 or 0 are used to tell us if the user can zoom in or out of images within the edition.
+The values 0 [no] or 1 [yes] are used to specify if the user can zoom in or out of images.
 
 #### Image manipulation
-The values 1 and 0 are used to tell us whether the user can manipulate these images in any way within the edition (brightness, saturation, etc.).
+The values 0 [no] or 1 [yes] are used to specify whether the user can manipulate the images (e.g. rotation, brightness, etc.).
 
 #### Text-image linking
-The values 1 and 0 are used to tell us whether the transcription and the image are linked so that clicking on a word in the image brings up the corresponding textual token and vice-versa.
+The values 0 [no] or 1 [yes] are used to tell us whether the transcription and the image are linked so that clicking on a word in the image brings up the corresponding word in the transcription and vice-versa.
 
 #### Source text translation
-The project provides a translation (not necessarily in English!) of the source text. If so, the corresponding [three-letter ISO code](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, type 0.
+The project provides a translation of the source material (not necessarily into English). If so, the corresponding [three-letter ISO codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, type 0.
 
 #### Website language
-The language the project website is written in. [Three-letter ISO Codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used.
+The project website is available in multiple languages. If so, the corresponding [three-letter ISO codes](http://www.loc.gov/standards/iso639-2/php/code_list.php) should be used. If not, simply type '0'.
 
 #### Glossary
-The values 1 or 0 are used to tell us if the edition provides a glossary.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition provides a glossary.
 
 #### Indices
-The values 1 or 0 are used to tell us if the edition provides indices.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition provides indices.
 
 #### String matching search
-The values 1 or 0 are used to tell us if the edition provides string matching (full text) search possibilities.
+The values 0 [no] or 1 [yes] are used to specify if the edition provides string matching (full text) search possibilities.
 
 #### Advanced search
-The values 1 or 0 are used to tell us if the edition provides an advanced search functionality.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition provides advanced search functionality.
 
 #### Creative Commons License
-The values 1 or 0 are used to specify if the project is protected by a Creative Commons License. 
+The values 0 [no], 0.5 [partially] or 1 [yes] are used to specify if the digital edition is protected by a Creative Commons License.
 
 #### Open Source/Open Access
-* 0: Proprietary, all material is copyrighted. The ‘source’ is closed and not reusable by other research projects. To access the material, users must pay a subscription.
-* 0.5: Same as above, but the subscription is free of charge.
-* 1: Open Access. The texts may be accessed through specific software, but the source is not accessible.
-* 1.5: Open Access and Open Source. Part of the data underlying the digital edition (e.g. text but not images) is freely available for access, study, redistribution and improvement (reuse).
-* 2: Open Access and Open Source. All data underlying the digital edition is freely available for access, study, redistribution and improvement (reuse).
+* 0: Proprietary, all material is copyrighted. The source is closed and not reusable by other research projects. To access the material, users must pay a subscription fee.
+* 0.5: Same as above but the subscription is free of charge.
+* 1: Open Access. The texts may be accessed through specific software but the source is not accessible.
+* 1.5: Open Access and Open Source. Part of the data underlying the digital edition (e.g. text but not images) is freely available for access and reuse.
+* 2: Open Access and Open Source. All data underlying the digital edition is freely available for access and reuse.
 
 #### Linked Open Data (LOD)
-The values 1 or 0 are used to specify if the project makes use of LOD standards and if it is linked to other projects.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition makes use of LOD standards and if it is linked to other projects/data.
 
-#### API
-The values 1 or 0 are used to specify if the project comes with an API (Application Programming Interface).
+#### Application Programming Interface (API)
+The values 0 [no] or 1 [yes] are used to specify if the digital edition comes with an API.
 
-#### Crowd-sourcing
-The values 1 or 0 are used to specify if the project relies/relied on crowd-sourced contributions.
+#### Crowdsourcing
+The values 0 [no] or 1 [yes] are used to specify if the digital edition relies/relied on crowdsourced contributions.
 
 #### Feedback
-The values 1 or 0 are used to specify if the project provides a feedback space or contact information for users to make comments or suggestions.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition provides a feedback space or contact information for users to make comments or suggestions.
 
 #### Technological statement
-This category assesses whether the project provides explicit and complete information about the Digital Humanities standards implemented and the ‘openness’ policies listed above.
-
-* 0: no explicit statement on standards and openness policies.
+This category assesses whether the digital edition provides complete information about technical aspects and practices.
+* 0: no information.
 * 0.5: partial information.
 * 1: complete information.
 
 #### Links to external resources
-The values 1 or 0 are used to tell if the project provides links to external relevant resources.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition provides links to external relevant resources.
 
-#### OCR or keyed?
+#### OCR'd or keyed
 The source text was digitised with Optical Character Recognition (OCR) software or manually keyed in.
 
-#### Mobile compatibility/app
+#### Mobile device compatibility
 The values 1, 0 and 0.5 are used to tell if the project can be seamlessly consulted on mobile devices. 0.5 means that some functionality is mobile-friendly but not all.
 
 #### Print-friendly view
-The values 1 or 0 are used to tell if the project provides a print-friendly view of the text (e.g. PDF) or if the browser produces a suitable, printable version of the content.
+The values 0 [no] or 1 [yes] are used to specify if the digital edition provides a print-friendly view of the text (e.g. PDF) or if the browser produces a suitable, printable version of the content.
 
 #### Print facsimile (complementary output)
-The values 1 or 0 are used to specify if the digital project is complemented by a printed facsimile.
+The values 0 [no] or 1 [yes] are used to specify if the digital project is complemented by a printed facsimile.
 
-#### Manuscript(s') repository
+#### Repository of source material
 The institution in which the source text is kept today.
 
-#### Manuscript(s') place of origin (if known)
+#### Place of origin of source material
 If known, the location from which the source text originated or where it was produced.
 
 #### Funding body
 The name of the funding agency. N/A is used if the project isn't supported by third-party funding.
 
-#### Budget
+#### Total budget
 How much the project cost.
 
 #### Infrastructure
-The technologies used to run the project (Drupal, Omeka, MySQL, etc.).
+The technologies used to build the digital edition (Drupal, Omeka, MySQL, etc.).
+
+#### Current availability
+Even if completed in the past, the digital edition is still viewable online today. The values 0 [no] or 1 [yes] are used.
