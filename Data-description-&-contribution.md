@@ -20,7 +20,7 @@ The fields the _Catalogue_ uses to classify information are listed below. Some t
 The words "**not provided**" are used to indicate that the website or project does not provide the relevant information.
 However you choose to contribute a digital edition to the _Catalogue_, please ensure you address as many of the following fields as possible.
 
-You can print a PDF-version of these fields here.
+You can print a PDF-version of these fields [here](https://github.com/gfranzini/digEds_cat/blob/master/catalogue-data-fields.pdf).
 &nbsp;
 
 #### Historical Period
