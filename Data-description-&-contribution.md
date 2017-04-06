@@ -12,7 +12,7 @@ This repository contains two .csv files:
 ## How to contribute a digital edition to the _Catalogue_
 There are **three different ways to contribute a digital edition**: 
 
-1. If you're familiar with GitHub, you know what to do: fork this repository, edit the .csv file and send a pull request. 
+1. If you're familiar with GitHub, you know what to do: fork this repository, edit the .csv file and create a pull request. 
 2. If you're not familiar with GitHub, you can create a GitHub [issue](https://github.com/gfranzini/digEds_cat/issues) with as much information about the edition as possible (see "Data fields" section below). The more information you provide, the sooner the edition will appear in the _Catalogue_.
 3. If you'd rather not use GitHub at all, you can fill-in a Google Form at this address: https://goo.gl/forms/4Ya3jwRCBi0VSexx2 Your entry will be moderated and added to the _Catalogue_ by an administrator.
 
