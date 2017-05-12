@@ -7,5 +7,6 @@ List of projects considered but not suitable for the _Catalogue_.
 * Lichfield: https://lichfield.ou.edu/
 * Luwian Corpus: http://web-corpora.net/LuwianCorpus/search/
 * Medici Archive: http://www.medici.org/
+* Niniveh Tablet Collection: http://www.fincke-cuneiform.com/nineveh/index.htm
 * Open Goldberg Variations: http://www.opengoldbergvariations.org/
 * Taxatio: https://www.hrionline.ac.uk/taxatio/forms
