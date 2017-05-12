@@ -6,4 +6,5 @@ List of projects considered but not suitable for the _Catalogue_.
 * LBI - Online database of Libyco-Berber Inscriptions of the Canary Islands and Northern Africa: http://www.institutum-canarium.org/lbi-project/index.php
 * Lichfield: https://lichfield.ou.edu/
 * Luwian Corpus: http://web-corpora.net/LuwianCorpus/search/
+* Open Goldberg Variations: http://www.opengoldbergvariations.org/
 * Taxatio: https://www.hrionline.ac.uk/taxatio/forms
