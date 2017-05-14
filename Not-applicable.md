@@ -2,6 +2,7 @@ List of projects considered but not suitable for the _Catalogue_.
 
 * Dartmouth Dante Project: http://dante.dartmouth.edu/
 * Diplomata Belgica: http://www.diplomata-belgica.be/colophon_en.html
+* Electronic Sawyer: http://www.esawyer.org.uk/about/index.html
 * Hofmeister XIX: http://www.hofmeister.rhul.ac.uk/2008/index.html
 * LBI - Online database of Libyco-Berber Inscriptions of the Canary Islands and Northern Africa: http://www.institutum-canarium.org/lbi-project/index.php
 * Lichfield: https://lichfield.ou.edu/
