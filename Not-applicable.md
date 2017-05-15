@@ -10,5 +10,6 @@ List of projects considered but not suitable for the _Catalogue_.
 * Medici Archive: http://www.medici.org/
 * Niniveh Tablet Collection: http://www.fincke-cuneiform.com/nineveh/index.htm
 * Open Goldberg Variations: http://www.opengoldbergvariations.org/
+* Orland Furioso e la sua traduzione in immagini: http://orlandofurioso.org/
 * Papyrus und Ostraka Projekt: https://papyri.uni-leipzig.de/content/start.xml?XSL.lastPage.SESSION=/content/start.xml
 * Taxatio: https://www.hrionline.ac.uk/taxatio/forms
