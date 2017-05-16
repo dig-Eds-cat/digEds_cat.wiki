@@ -1,5 +1,6 @@
 List of projects considered but not suitable for the _Catalogue_.
 
+* Bentham Project: http://www.ucl.ac.uk/Bentham-Project
 * Dartmouth Dante Project: http://dante.dartmouth.edu/
 * Diplomata Belgica: http://www.diplomata-belgica.be/colophon_en.html
 * Electronic Sawyer: http://www.esawyer.org.uk/about/index.html
