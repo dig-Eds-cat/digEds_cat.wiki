@@ -182,19 +182,19 @@ The values 0 [no] or 1 [yes] are used to specify if the digital edition provides
 The values 0 [no] or 1 [yes] are used to specify if the digital project is complemented by a printed facsimile.
 
 #### Repository of source material
-The institution in which the source text is kept today.
+The institution(s) that house the source text(s).
 
 #### Place of origin of source material
 If known, the location from which the source text originated or where it was produced.
 
-#### Funding body
-The name of the funding agency. N/A is used if the project isn't supported by third-party funding.
+#### Sponsor/Funding body
+The name of the funding agency. `N/A` is used if the project isn't supported by third-party funding.
 
-#### Total budget
-How much the project cost.
+#### Budget (rough)
+How much the project cost. All currencies are supported and the numeric value should use commas as thousands separators (e.g. £10,000). The value `no information provided` is used to indicate that the project website does not make this information known; `0` is used to indicate that the project specifies that it does not rely on funding.
 
 #### Infrastructure
-The technologies used to build the digital edition (Drupal, Omeka, MySQL, etc.).
+The technologies used to build the digital edition (Drupal, Omeka, MySQL, etc.). If multiple, please separate with a semicolon.
 
 #### Current availability
-Even if completed in the past, the digital edition is still viewable online today. The values 0 [no] or 1 [yes] are used.
+Even if completed in the past, the digital edition is still viewable online today. The values `0` [no] or `1` [yes] are used.
