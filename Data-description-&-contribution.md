@@ -146,7 +146,7 @@ The values `0` [no], `0.5` [partially] or `1` [yes] are used to specify if the d
 * `2`: Open Access and Open Source. All data underlying the digital edition is freely available for access and reuse.
 
 #### Linked Open Data (LOD)
-The values `0` [no] or `1` [yes] are used to specify if the digital edition makes use of LOD standards and if it is linked to other projects/data.
+The values `0` [no] or `1` [yes] are used to specify if the digital edition makes use of [Linked Open Data](http://programminghistorian.org/lessons/intro-to-linked-data) (LOD) standards and if it is linked to other projects/data.
 
 #### Application Programming Interface (API)
 The values `0` [no] or `1` [yes] are used to specify if the digital edition comes with an API.
