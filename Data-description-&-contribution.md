@@ -195,3 +195,6 @@ The technologies used to build the digital edition (Drupal, Omeka, MySQL, etc.).
 
 #### Current availability
 Even if completed in the past, the digital edition is still viewable online today. The values `0` [no] or `1` [yes] are used.
+
+#### Sahle Catalog
+Indicates whether a digital edition is also present in [Patrick Sahle's Catalog of Digital Scholarly Editions](http://www.digitale-edition.de/). The values `0` [no] or `1` [yes] are used.
