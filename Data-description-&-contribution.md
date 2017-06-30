@@ -106,7 +106,7 @@ The XML(TEI) encoded text is available for download.
 * `1`: yes
 
 #### Images
-The values `0` [no], `0.5` [some] or `1` [yes] are used to specify if the edition comes with images. 
+The values `0` [no], `0.5` [some] or `1` [yes] are used to specify if the edition comes with images. The value `not provided` is used for digital editions protected by access restrictions or paywalls whose homepage does not make clear whether images are provided.
 
 #### Zoom images
 The values `0` [no] or `1` [yes] are used to specify if the user can zoom in or out of images.
