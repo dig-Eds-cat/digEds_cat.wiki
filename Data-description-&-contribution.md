@@ -99,8 +99,8 @@ The source material is encoded in XML-TEI. Values:
 * `0.5`: XML but not TEI
 * `1`: XML-TEI is used
 
-#### XML(TEI) transcription is available to download
-The XML(TEI) encoded text is available for download.
+#### XML(-TEI) transcription is available to download
+The XML(-TEI) encoded text is available for download.
 * `0`: no
 * `0.5`: partially
 * `1`: yes
