@@ -80,7 +80,7 @@ The target audience of the digital edition project (scholars, students, general 
 #### Philological statement
 * `0`: No information on the editorial methods and practices nor on the source (digital or printed) of the text.
 * `0.5`: Some information about the source, and of the author, date and accuracy of the digital edition.
-* `1`: Complete information on the source of the text, as well as on the author, date and accuracy of the digital edition; (Digital Humanities( standards implemented, including modelling, markup language, data structure and software.
+* `1`: Complete information on the source of the text, as well as on the author, date and accuracy of the digital edition; (Digital Humanities) standards implemented, including modelling, markup language, data structure and software.
 
 #### Account of textual variance
 * `0`: No account of textual variance is given. The digital edition is a reproduction of a given print edition without any account of variants.
