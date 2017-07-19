@@ -20,14 +20,40 @@ It's important you're consistent and follow these guidelines for the [web applic
 
 If you want to **suggest changes to existing editions**, please add these as issues in this repository with the name of the edition in question.
 
-## Data fields in the _Catalogue_
+## Data fields
 The fields the _Catalogue_ uses to classify information are listed below. Some take free text, others use predefined values. 
 The words "**not provided**" are used to indicate that the website or project does not provide the relevant information.
 However you choose to contribute a digital edition to the _Catalogue_, please ensure you address as many of the following fields as possible.
 
 Overview (click on a link below to jump to the corresponding field description).
-* [Historical Period](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#historical-period)
-
+1. [Historical Period](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#historical-period)
+2. [Time/Century](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#timecentury)
+3. [Edition name](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#edition-name)
+4. [URL](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#url)
+5. [Scholarly](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#scholarly)
+6. [Digital vs. Digitised](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#digital-vs-digitised)
+7. [Edition](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#edition)
+8. [Language](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#language)
+9. [Writing support](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#writing-support)
+10. [Begin date](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#begin-date)
+11. [End date](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#end-date)
+12. [Manager(s)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#manager)
+13. [Participating institution(s)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#participating-institutions)
+14. [Audience](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#audience)
+15. [Philological statement](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#philological-statement)
+16. [Account of textual variance](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#account-of-textual-variance)
+17. [Value of witnesses](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#value-of-witnesses)
+18. [XML(-TEI) transcription](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#xml-tei-transcription)
+19. [XML(-TEI) transcription is available to download](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#xml-tei-transcription-is-available-to-download)
+20. [Images](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#images)
+21. [Zoom images](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#zoom-images)
+22. [Image manipulation](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#image-manipulation)
+23. [Text-image linking](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#text-image-linking)
+24. [Source text translation](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#source-text-translation)
+25. [Website language](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#website-language)
+26. [Glossary](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#glossary)
+27. [Indices](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#indices)
+28. []()
 
 ***
 
