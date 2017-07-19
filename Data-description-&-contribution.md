@@ -182,7 +182,7 @@ The values `0` [no] or `1` [yes] are used to specify if the digital project is c
 The institution(s) that house the source text(s). `N/A` is used if the source is a new edition without a physical location, and `not provided` is used to indicate that the project website does not give clear information about the source's current repository.
 
 #### Place of origin of source material
-If known, the location from which the source text originated or where it was produced. 
+If known, the location from which the source text originated or where it was produced. `N/A` is used to indicate that the project does not have a physical provenance, and `not provided` is used to indicate that the project website does not give clear information about the source's provenance.
 
 #### Sponsor/Funding body
 The name of the funding agency. `N/A` is used if the project isn't supported by third-party funding.
