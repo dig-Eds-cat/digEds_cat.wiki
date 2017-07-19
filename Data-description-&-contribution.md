@@ -170,7 +170,7 @@ The values `0` [no] or `1` [yes] are used to specify if the digital edition prov
 The source text was digitised with Optical Character Recognition (OCR) software or manually Keyed in.
 
 #### Mobile-friendly/application
-The values `1`, `0` and `0.5` are used to tell if the project is mobile friendly in accordance with <a href="https://search.google.com/search-console/mobile-friendly" title="Opens in new tab" target="_blank">Google's Search Console Mobile-Friendly Test</a>. The value `0.5` means that some of the project's functionality is mobile-friendly but not all.
+The values `1` and `0` are used to tell if the project is mobile friendly in accordance with <a href="https://search.google.com/search-console/mobile-friendly" title="Opens in new tab" target="_blank">Google's Search Console Mobile-Friendly Test</a>.
 
 #### Print-friendly view
 The values `0` [no] or `1` [yes] are used to specify if the digital edition provides a print-friendly view of the text (e.g. PDF) or if the browser produces a suitable, printable version of the content.
