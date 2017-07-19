@@ -67,10 +67,13 @@ However you choose to contribute a digital edition to the _Catalogue_, please en
 39. [Mobile-friendly/application](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#mobile-friendlyapplication)
 40. [Print-friendly view](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#print-friendly-view)
 41. [Print facsimile (complementary output)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#print-facsimile-complementary-output)
-42.
-43.
-44.
-45.
+42. [Repository of source material](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#repository-of-source-material)
+43. [Place of origin of source material](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#place-of-origin-of-source-material)
+44. [Sponsor/Funding body](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#sponsorfunding-body)
+45. [Budget (rough)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#budget-rough)
+46. [Infrastructure](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#infrastructure)
+47. [Current availability](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#current-availability)
+48. [Sahle Catalog](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#sahle-catalog)
 ***
 
 #### Historical Period
@@ -246,3 +249,7 @@ Even if completed in the past, the digital edition is still viewable online toda
 
 #### Sahle Catalog
 Indicates whether a digital edition is also present in [Patrick Sahle's _Catalog of Digital Scholarly Editions_](http://www.digitale-edition.de/). The values `0` [no] or `1` [yes] are used.
+
+***
+
+### [BACK TO TOP](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#how-the-data-is-collected-and-organised-in-the-catalogue)
