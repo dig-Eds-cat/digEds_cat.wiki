@@ -1,4 +1,4 @@
-## How the data is collected and organised in the _Catalogue_
+# How the data is collected and organised in the _Catalogue_
 The _Catalogue of Digital Editions_ is continuously updated with new digital editions and the latest information pertaining to the previously processed entries.
 All of the data is collected in a single **c**omma **s**eparated **v**alue (.csv) file. Updates to the .csv file are regularly synced with the _Catalogue of Digital Editions Web App_. 
 
@@ -9,7 +9,7 @@ This repository contains two .csv files:
 1. `digEds_cat.csv`: this is the complete _Catalogue_ and the file you'll want to download, reuse or contribute to.
 2. `institutions_places_enriched.csv`: this file collects the coordinates of geographical locations mentioned in the _Catalogue_ for their display in the web application.
 
-## How to contribute a digital edition to the _Catalogue_
+# How to contribute a digital edition to the _Catalogue_
 There are **three different ways to contribute a digital edition**: 
 
 1. If you're familiar with GitHub, you know what to do: fork this repository, edit the .csv file and create a pull request. 
