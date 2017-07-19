@@ -25,7 +25,7 @@ The fields the _Catalogue_ uses to classify information are listed below. Some t
 The words "**not provided**" are used to indicate that the website or project does not provide the relevant information.
 However you choose to contribute a digital edition to the _Catalogue_, please ensure you address as many of the following fields as possible.
 
-Overview (click on a link below to jump to the corresponding field description).
+**Overview (click on a link below to jump to the corresponding field description).**
 1. [Historical Period](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#historical-period)
 2. [Time/Century](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#timecentury)
 3. [Edition name](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#edition-name)
@@ -53,8 +53,24 @@ Overview (click on a link below to jump to the corresponding field description).
 25. [Website language](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#website-language)
 26. [Glossary](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#glossary)
 27. [Indices](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#indices)
-28. []()
-
+28. [String matching search](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#string-matching-search)
+29. [Advanced search](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#advanced-search)
+30. [Creative Commons License](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#creative-commons-license)
+31. [Open Source/Open Access](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#open-sourceopen-access)
+32. [Linked Open Data (LOD)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#linked-open-data-lod)
+33. [Application Programming Interface (API)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#application-programming-interface-api)
+34. [Crowdsourcing](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#crowdsourcing)
+35. [Feedback](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#feedback)
+36. [Technological statement](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#technological-statement)
+37. [Links to external sources](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#links-to-external-resources)
+38. [OCR'd or keyed](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#ocrd-or-keyed)
+39. [Mobile-friendly/application](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#mobile-friendlyapplication)
+40. [Print-friendly view](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#print-friendly-view)
+41. [Print facsimile (complementary output)](https://github.com/gfranzini/digEds_cat/wiki/Data-description-&-contribution#print-facsimile-complementary-output)
+42.
+43.
+44.
+45.
 ***
 
 #### Historical Period
