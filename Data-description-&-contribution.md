@@ -10,6 +10,8 @@ This repository contains two .csv files:
 2. `institutions_places_enriched.csv`: this file collects the coordinates of geographical locations mentioned in the _Catalogue_ for their display in the web application.
 
 # How to contribute a digital edition to the _Catalogue_
+The project is constantly evolving as users request more features and development on the app moves forward. At the moment we don't accept ebooks, any form of commercial digital books or transcriptions made available via Wikisource, but projects whose authorship can be traced back to one or multiple individuals with, if possible, an institutional affiliation (university and/or GLAM institution). We primarily look for digital editions and digital scholarly editions (by which we mean editions with a strong critical component) but people are also beginning to submit digital archives, textual collections where some texts are treated in more detail, etc. It's worth noting that people define their projects in various ways (e.g. a project may define itself as a database when it fact it might be more of a digital archive) using different terms synonymously. This makes it difficult to pick what should be included in our list or not. The line of inclusion in our catalogue is a little blurry but it reflects the fuzziness that comes with these projects.
+
 There are **three different ways to contribute a digital edition**: 
 
 1. If you're familiar with GitHub, you know what to do: fork this repository, edit the .csv file and create a pull request. 
