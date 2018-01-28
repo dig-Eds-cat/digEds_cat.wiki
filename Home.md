@@ -1,4 +1,3 @@
-![Catalogue_logo](https://github.com/gfranzini/digEds_cat/blob/master/DigEds_Cat_small.png)
 ## What is the _Catalogue of Digital Editions_?
 This project showcases the data collection work I'm carrying out as part of my PhD studies at the [UCL Centre for Digital Humanities](http://www.ucl.ac.uk/dh) under the supervision of Prof. Melissa Terras and Simon Mahony.
 This research seeks to examine best practice in the field of digital editing by collating relevant evidence in a detailed catalogue of extant digital (textual) editions. The projects included in the _Catalogue_ come from numerous sources and their selection follows basic criteria: the electronic texts can be ongoing or complete projects, born-digital editions or electronic reproductions of print volumes.
