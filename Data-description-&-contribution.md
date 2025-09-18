@@ -10,4 +10,4 @@ This repository contains two .csv files:
 2. `institutions_places_enriched.csv`: this file collects the coordinates of geographical locations mentioned in the _Catalogue_ for their display in the web application.
 
 # How to contribute a digital edition to the _Catalogue_
-See the [CONTRIBUTING.md](.github/CONTRIBUTING.md) file of this repository.
+See the [CONTRIBUTING.md](https://github.com/dig-Eds-cat/digEds_cat/blob/main/.github/CONTRIBUTING.md) file of this repository.
